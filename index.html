@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مكسرات أثر | لكل أثر مذاق يروي أجمل حكاية</title>
+<meta property="og:image" content="https://ibb.co/tPncNk2V" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #2c1654;
+      --bg-card: #3a1f6d;
+      --bg-soft: #492887;
+      --gold: #d4a359;
+      --gold-light: #e8be7a;
+      --text-main: #ffffff;
+      --text-muted: #d8cceb;
+      --green-wa: #25d366;
+      --border: rgba(212, 163, 89, 0.25);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Cairo', sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.7;
+      padding-bottom: 40px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* الهيدر والتعريف */
+    header {
+      text-align: center;
+      padding: 44px 18px 32px;
+      background: radial-gradient(circle at top, #2c2219 0%, var(--bg-dark) 75%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(212, 163, 89, 0.15);
+      color: var(--gold-light);
+      border: 1px solid var(--border);
+      padding: 4px 14px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .slogan {
+      font-size: 1.1rem;
+      color: var(--gold-light);
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .about-text {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      max-width: 580px;
+      margin: 0 auto 24px;
+    }
+
+    .cta-scroll {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--gold), #b8843b);
+      color: #14110f;
+      font-weight: 800;
+      padding: 12px 28px;
+      border-radius: 12px;
+      text-decoration: none;
+      transition: transform 0.2s ease;
+    }
+
+    .cta-scroll:hover {
+      transform: translateY(-2px);
+    }
+
+    /* قسم البكج الرباعي */
+    .section-title {
+      text-align: center;
+      margin: 34px 0 8px;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .section-sub {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+    }
+
+    /* مجسم العلبة الرباعية */
+    .box-visual {
+      background: var(--bg-card);
+      border: 2px solid var(--gold);
+      border-radius: 20px;
+      padding: 16px;
+      margin-bottom: 24px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .box-label {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--gold-light);
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .slot-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .slot-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    select, input, textarea {
+      width: 100%;
+      background: #161210;
+      color: var(--text-main);
+      border: 1px solid #3c322b;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.95rem;
+      outline: none;
+    }
+
+    select:focus, input:focus, textarea:focus {
+      border-color: var(--gold);
+    }
+
+    /* خيارات الوزن وبيانات الزبون */
+    .card-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.92rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+
+    .summary-bar {
+      background: rgba(212, 163, 89, 0.1);
+      border: 1px dashed var(--gold);
+      border-radius: 12px;
+      padding: 14px;
+      margin: 18px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .summary-bar span {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .summary-bar strong {
+      color: var(--gold-light);
+      font-size: 1.25rem;
+    }
+
+    .btn-whatsapp {
+      width: 100%;
+      background: var(--green-wa);
+      color: #0b2414;
+      border: none;
+      border-radius: 14px;
+      padding: 15px;
+      font-size: 1.1rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: opacity 0.2s ease;
+    }
+
+    .btn-whatsapp:hover {
+      opacity: 0.92;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    footer a {
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    @media (max-width: 480px) {
+      .grid-4 {
+        grid-template-columns: 1fr;
+      }
+      h1 {
+        font-size: 1.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <span class="badge">تحميص طازج وجودة فاخرة</span>
+      <h1>مكسرات أثر</h1>
+      <p class="slogan">«لكل أثر مذاق يروي أجمل حكاية»</p>
+      
+      <a href="#builder" class="cta-scroll">صمّم بكج الـ 4 أقسام الآن ↓</a>
+    </div>
+  </header>
+
+  <main class="container" id="builder">
+    <h2 class="section-title">صمّم بكج أثر الرباعي</h2>
+    <p class="section-sub">اختر نوع المكسرات المفضل لديك في كل قسم من الأقسام الأربعة</p>
+
+    <!-- مجسم البكج الرباعي -->
+    <div class="box-visual">
+      <div class="box-label">📦 تقسيمة علبة أثر (4 أقسام حسب اختيارك)</div>
+      <div class="grid-4" id="slotsContainer">
+        <!-- يتم توليد الأقسام الأربعة تلقائياً عبر الجافاسكريبت -->
+      </div>
+    </div>
+
+    <!-- تفاصيل الحجم والطلب -->
+    <div class="card-panel">
+      <div class="form-group">
+        <label for="boxSize">حجم البكج الكلي:</label>
+        <select id="boxSize" onchange="calculateTotal()">
+          <option value="1" data-label="500 غرام (نصف كيلو)">500 غرام (نصف كيلو - 125غ لكل قسم)</option>
+          <option value="2" data-label="1000 غرام (كيلو كامل)">1000 غرام (كيلو كامل - 250غ لكل قسم)</option>
+        </select>
+      </div>
+
+      <div class="summary-bar">
+        <span>التكلفة التقديرية للبكج:</span>
+        <strong id="totalPrice">0 ل.س</strong>
+      </div>
+
+      <div class="form-group">
+        <label for="customerName">الاسم الكريم:</label>
+        <input type="text" id="customerName" placeholder="اكتب اسمك هنا..." />
+      </div>
+
+      <div class="form-group">
+        <label for="customerAddress">المحافظة / العنوان بالتفصيل:</label>
+        <input type="text" id="customerAddress" placeholder="مثال: إدلب - الحي الغربي..." />
+      </div>
+
+      <div class="form-group">
+        <label for="orderNotes">ملاحظات إضافية (اختياري):</label>
+        <textarea id="orderNotes" rows="2" placeholder="مثال: تحميص إضافي، بدون ملح، تغليف هدية..."></textarea>
+      </div>
+
+      <button class="btn-whatsapp" onclick="sendToWhatsApp()">
+        <span>إرسال الطلب عبر واتساب</span>
+      </button>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>مكسرات أثر — نخدمكم بكل حب وجودة</p>
+      <p style="margin-top: 6px;">للتواصل المباشر عبر واتساب: <a id="directWaLink" href="#" target="_blank">اضغط هنا</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // ==========================================
+    // إعدادات المالك (عدّل الرقم والأصناف والأسعار من هنا فقط)
+    // ==========================================
+    const WHATSAPP_NUMBER = "933670158"; // ضع رقم الواتساب بصيغة دولية بدون + أو أصفار في البداية
+    const CURRENCY = "ل.س"; // العملة (ل.س أو $)
+
+    // قائمة المكسرات المتوفرة (السعر هو سعر القسم الواحد في علبة الـ 500 غرام)
+    const NUTS_MENU = [
+      { name: "فستق حلبي محمص", price: 35000 },
+      { name: "كاجو جامبو محمص", price: 32000 },
+      { name: "لوز مقشر", price: 25000 },
+      { name: "بندق محمص فاخر", price: 28000 },
+      { name: "جوز (عين الجمل)", price: 24000 },
+      { name: "مكسرات مشكلة ملكية", price: 30000 },
+      { name: "بزر أبيض / دوار الشمس", price: 12000 }
+    ];
+    // ==========================================
+
+    const slotsContainer = document.getElementById("slotsContainer");
+    const directWaLink = document.getElementById("directWaLink");
+    directWaLink.href = `https://wa.me/${WHATSAPP_NUMBER}`;
+
+    // إنشاء الأقسام الأربعة
+    for (let i = 1; i <= 4; i++) {
+      const slotDiv = document.createElement("div");
+      slotDiv.className = "slot-card";
+
+      let optionsHTML = NUTS_MENU.map((item, idx) =>
+        `<option value="${idx}" ${idx === (i - 1) % NUTS_MENU.length ? "selected" : ""}>${item.name}</option>`
+      ).join("");
+
+      slotDiv.innerHTML = `
+        <div class="slot-header">
+          <span>القسم ${i}</span>
+          <span id="slotPrice${i}" style="font-size:0.8rem; color:#b8aea3;"></span>
+        </div>
+        <select id="slotSelect${i}" onchange="calculateTotal()">
+          ${optionsHTML}
+        </select>
+      `;
+      slotsContainer.appendChild(slotDiv);
+    }
+
+    function calculateTotal() {
+      const multiplier = Number(document.getElementById("boxSize").value);
+      let total = 0;
+
+      for (let i = 1; i <= 4; i++) {
+        const selectedIndex = document.getElementById(`slotSelect${i}`).value;
+        const itemPrice = NUTS_MENU[selectedIndex].price * multiplier;
+        document.getElementById(`slotPrice${i}`).textContent = `${itemPrice.toLocaleString()} ${CURRENCY}`;
+        total += itemPrice;
+      }
+
+      document.getElementById("totalPrice").textContent = `${total.toLocaleString()} ${CURRENCY}`;
+    }
+
+    function sendToWhatsApp() {
+      const name = document.getElementById("customerName").value.trim();
+      const address = document.getElementById("customerAddress").value.trim();
+      const notes = document.getElementById("orderNotes").value.trim();
+      const sizeSelect = document.getElementById("boxSize");
+      const sizeLabel = sizeSelect.options[sizeSelect.selectedIndex].getAttribute("data-label");
+      const totalText = document.getElementById("totalPrice").textContent;
+
+      if (!name || !address) {
+        alert("يرجى كتابة الاسم والعنوان لإرسال الطلب.");
+        return;
+      }
+
+      let selections = [];
+      for (let i = 1; i <= 4; i++) {
+        const idx = document.getElementById(`slotSelect${i}`).value;
+        selections.push(`• القسم ${i}: ${NUTS_MENU[idx].name}`);
+      }
+
+      const message =
+`مرحباً *مكسرات أثر* 🥜
+أرغب بطلب بكج رباعي مخصص:
+
+*تفاصيل البكج:*
+${selections.join("\n")}
+
+*الحجم:* ${sizeLabel}
+*التكلفة التقديرية:* ${totalText}
+
+*بيانات الزبون:*
+• الاسم: ${name}
+• العنوان: ${address}${notes ? `\n• ملاحظات: ${notes}` : ""}`;
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank");
+    }
+
+    calculateTotal();
+  </script>
+<a href="https://www.instagram.com/notes_athar?utm_source=qr&lqvp=MWd5cG56emdmc2FsMA==" target="_blank" style="display:block;max-width:480px;margin:16px auto;padding:14px 20px;border-radius:12px;background:#d4af37;color:#111;font-weight:bold;text-align:center;text-decoration:none;">صفحتنا على إنستغرام (@notes_athar)</a>
+<p class="about-text">
+        نختار لك أجود أنواع المكسرات المحمصة بعناية فائقة لنمنحك تجربة ضيافة استثنائية.
+        صمّم علبتك الرباعية الخاصة واختر الأصناف التي تفضلها في كل قسم، ونحن نجهزها طازجة ونوصلها لباب بيتك.
+      </p>
+</body>
+</html>
